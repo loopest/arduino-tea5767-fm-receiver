@@ -1,8 +1,6 @@
 /*
  Digital FM Radio using TEA5767 & Arduino Nano
  @loopest - https://github.com/loopest/arduino-tea5767-fm-digital-receiver
-
-
   License / Copyright:
   Copyright (c) 2026 [loopest]. Licensed under the MIT License.
 */
@@ -14,24 +12,20 @@
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 TEA5767N Radio = TEA5767N();
-
 //character symbols
 byte SND1x5[] = { B00001, B00011, B00101, B01001, B01001, B01011, B11011, B11000 }; // Musical Note Symbol
 byte SSP1x5[] = { B00001, B00011, B01111, B01111, B01111, B01111, B00011, B00001 }; // Speaker Symbol
-
 // pins
 #define ENCODER_CLK 2
 #define ENCODER_DT 3
 #define BUTTON_MUTE 5
 #define BUTTON_PRESET 6
-
 // Var
 float frequency = 100.1; // initial frequency of the radio when turned on.
 bool isMuted = false;
 int presetIndex = 0;
 float presets[] = {100.1, 92.7, 91.9, 93.5, 98.3, 90.8, 106.4, 91.1}; // preset stations (currently are the most a
 int numPresets = 8;
-
 // Encoder var
 volatile int lastEncoderState;
 volatile int currentEncoderState;
@@ -44,7 +38,6 @@ unsigned long lastMuteTime = 0;
 unsigned long lastPresetTime = 0;
 const unsigned long DEBOUNCE_DELAY = 50;
 
-
 void setup() {
   pinMode(ENCODER_CLK, INPUT_PULLUP);
   pinMode(ENCODER_DT, INPUT_PULLUP);
@@ -53,7 +46,6 @@ void setup() {
 
   lcd.init();
   lcd.backlight();
-  
   //intro animation
   lcd.createChar(0, SND1x5);
   lcd.setCursor(3, 0);
@@ -70,11 +62,9 @@ void setup() {
   updateDisplay();
 }
 
-
 void loop() {
   unsigned long currentTime = millis();
-  
-
+ 
   currentEncoderState = digitalRead(ENCODER_CLK);
   if (currentEncoderState != lastEncoderState) {
     
@@ -83,13 +73,11 @@ void loop() {
     } else {
       frequency -= 0.1; // counter-clockwise
     }
-   
     frequency = constrain(frequency, 87.5, 108.0);
     setFrequency(frequency);
     displayNeedsUpdate = true;
     lastEncoderState = currentEncoderState;
   }
-
 
   if (digitalRead(BUTTON_MUTE) == LOW && (currentTime - lastMuteTime) > DEBOUNCE_DELAY) {
     lastMuteTime = currentTime;
@@ -102,7 +90,6 @@ void loop() {
     }
   }
 
-
   if (digitalRead(BUTTON_PRESET) == LOW && (currentTime - lastPresetTime) > DEBOUNCE_DELAY) {
     lastPresetTime = currentTime;
     presetIndex = (presetIndex + 1) % numPresets;
@@ -114,8 +101,6 @@ void loop() {
       delay(1);
     }
   }
-
-  
   if (displayNeedsUpdate && (currentTime - lastDisplayUpdate) > DISPLAY_UPDATE_INTERVAL) {
     updateDisplay();
     displayNeedsUpdate = false;
@@ -125,12 +110,9 @@ void loop() {
 
 void updateDisplay() {
   lcd.clear();
-  
-
   lcd.setCursor(3, 0);
   lcd.print("Frequency:");
   
-
   bool onPreset = false;
   for (int i = 0; i < numPresets; i++) {
     if (abs(frequency - presets[i]) < 0.05) {
