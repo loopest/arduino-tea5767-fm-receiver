@@ -16,8 +16,8 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 TEA5767N Radio = TEA5767N();
 
 //character symbols
-byte SND1x5[] = { B00001, B00011, B00101, B01001, B01001, B01011, B11011, B11000 }; // Melody Symbol
-byte SSP1x5[] = { B00001, B00011, B01111, B01111, B01111, B01111, B00011, B00001 }; // Mute Symbol
+byte SND1x5[] = { B00001, B00011, B00101, B01001, B01001, B01011, B11011, B11000 }; // Musical Note Symbol
+byte SSP1x5[] = { B00001, B00011, B01111, B01111, B01111, B01111, B00011, B00001 }; // Speaker Symbol
 
 // pins
 #define ENCODER_CLK 2
