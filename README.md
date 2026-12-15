@@ -8,10 +8,14 @@ The device is powered by an single 18650 Lithium-Ion battery, supported by a ded
 
 Now I started with building many circuits that I could find online with similar components but I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by GreatScott, my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project like this.
 
-Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
+![FM Radio Prototype](Images/FMback.jpg)
 
 Guide to Build: 
-To build the circuit just follow the schematic circuit, for initial testing on breadboard if you don't 
-![FM Radio Prototype](Images/FMback.jpg)
+To build the circuit just follow the schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
+
 ![FM Radio Prototype](Hardware/Schematics/FMRC.png)
+
+
 ![FM Radio Prototype](Hardware/Schematics/BTFMRC.png)
+
+Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
