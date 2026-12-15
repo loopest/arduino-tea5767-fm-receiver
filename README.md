@@ -15,7 +15,7 @@ To build the circuit just follow the schematic circuit, for initial testing on b
 
 ![FM Radio Prototype](Hardware/Schematics/FMRC.png)
 
-
-![FM Radio Prototype](Hardware/Schematics/BTFMRC.png)
-
+<p  align="center">
+<img src = "Hardware/Schematics/BTFMRC.png" />
+<\p>
 Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
