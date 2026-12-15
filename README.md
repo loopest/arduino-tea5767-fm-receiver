@@ -13,8 +13,7 @@ Now I started with building many circuits that I could find online with similar 
 Guide to Build: 
 To build the circuit just follow the schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
 
-<p  align="center">
-  <img src = "Hardware/BOM/BOM.pdf"/>
+[View the PDF document](./Hardware/BOM/BOM.pdf)
 
 <p  align="center">
   <img src = "Hardware/Schematics/FMRC.png"/>
