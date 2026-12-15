@@ -14,7 +14,7 @@ Guide to Build:
 To build the circuit just follow the schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
 
 <p  align="center">
-  <img src = "Hardware/BOM/BOM.jpg" width="500" alt="Bill Of Materials" />
+  <img src = "Hardware/BOM/BOM.jpg" width="800"/>
 
 <p  align="center">
   <img src = "Hardware/Schematics/FMRC.png"/>
