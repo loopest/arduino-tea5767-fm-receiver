@@ -1,7 +1,25 @@
 # arduino-tea5767-fm-digital-receiver
 
-An low-cost digital FM radio using TEA5767 module and Arduino microcontroller.
-<br><br>
+A compact, breadboard-friendly FM radio built around an **Arduino Nano** and a **TEA5767** FM receiver module covering **87.5–108 MHz**, powered by a rechargeable **18650 Li-ion** battery. It supports manual tuning, preset station selection, mute control, frequency readout on a **16x2 I²C LCD**, and audio output to both a built-in speaker and external headphones/speakers via a **3.5mm jack**.<br><br>
+
+## About & Design Notes
+Inspired by a similar GreatScott project, this design focuses on simplicity, low cost, and prebuilt modules so it is easy to assemble and test on a breadboard.
+
+- **Key Features:** Manual frequency tuning, station presets, mute toggle, live frequency display on a 16x2 LCD, standalone speaker output, and a 3.5mm jack for earphones/external speakers.
+- **Design Trade-offs:** Keeps wiring simple and modular, though it currently lacks hardware/software volume control, and the 3.7V-to-5V boost power stage is basic rather than ultra-high efficiency.
+
+## Build Guide
+
+### Power & Audio Architecture
+- **Power Stage:** A single **18650 Li-ion** cell pairs with a **TP4056** USB charging module, an **MT3608** boost converter stepping 3.7V up to a regulated **5V** rail, and a **master power switch** to turn the system on or off.
+- **Control & Display:** The **Arduino Nano** communicates with both the **TEA5767** module and the **16x2 LCD** over **I²C**.
+- **Audio Path:** The TEA5767's line-level output is too weak to drive a speaker directly. An **AUX/TRRS breakout module** routes the audio signal into an **amplifier module** (verify whether yours is an **LM386** audio amp or **LM385** reference/regulator) to drive the standalone speaker, while the TEA5767's onboard **3.5mm jack** remains available for headphones or external speakers.
+
+### Assembly Steps
+1. **Bench / Breadboard Test First:** Follow the schematic and power the **Arduino Nano** via USB or a clean **5V** supply first to verify I²C communication (LCD + TEA5767), tuning buttons, and audio before wiring the full battery/boost stage.
+2. **Wire Power & I²C Buses:** Connect the 18650 cell through the **TP4056**, **MT3608** (set to **5V**), and **master power switch**, then wire `5V`, `GND`, `SDA`, and `SCL` across the Arduino Nano, 16x2 LCD, and TEA5767.
+3. **Connect Audio Stage:** Wire the TEA5767 audio output through the **TRRS module** into the **amplifier module** and **speaker**, keeping ground references common to reduce hum/noise.
+4. **Flash & Test:** Upload your sketch from `firmware/main.ino`, switch on power, and test manual tuning, presets, mute, LCD display, and both speaker and 3.5mm jack outputs.
 
 <p align="center">
   <img src="Images/FMfront.jpg" width="400" height="300"alt="Image 1"/>
