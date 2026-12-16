@@ -13,12 +13,12 @@ The device is powered by an single 18650 Lithium-Ion battery, supported by a ded
 Now I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by [`GreatScottLab`](https://www.instructables.com/Make-Your-Own-FM-Radio/), my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project, but not super efficient.
 
 # Build Guide  : 
-To build the circuit just follow the given schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
+To build the circuit just follow the given schematic circuit, and for initial testing on breadboard connection of arduino to an host or an clean 5V supply for power should be enough.
 
 <p  align="center">
   <img src = "Hardware/Schematics/FMRC.png"  width="760"/>
 
-The 16x2 LCD and the TEA5767 module use I²C Communication with Arduino Nano. For audio output, the TEA5767 Module offers an female jack connection where an external speaker or earphone can be connected. For betterment I decided to add an stand-alone speaker to the circuit, for this I have used an TRRS module which basically converts the aux connection between the TEA5767 (audio output) into pin connection which is then connected to an LM385 Amplifier Module for boosting the audio output because the TEA5767's line-level output is too weak to drive a speaker directly. The amplified output is then delivered to a standalone speaker.
+The 16x2 LCD and the TEA5767 module use I²C Communication with Arduino Nano. For audio output, the TEA5767 Module offers an female jack connection where an external speaker or earphone can be connected. For betterment I decided to add an stand-alone speaker to the circuit, for this I have used an TRRS module which basically converts the aux connection between the TEA5767 (audio output) into pin connection which is then connected to an LM385 Amplifier Module for boosting the audio output because the TEA5767's line-level output is too weak to drive a speaker directly. The amplified output is then delivered to a speaker.
 
 The circuit is powered by a rechargeable 18650 lithium-ion battery, making the entire system portable.
 
