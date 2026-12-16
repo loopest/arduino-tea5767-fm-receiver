@@ -2,7 +2,7 @@
 
 A compact, breadboard-friendly FM radio built around an **Arduino Nano** and a TEA5767 FM receiver module covering 87.5–108 MHz, powered by a rechargeable 18650 Li-ion battery. It supports manual tuning, preset station selection, mute control, frequency readout on a 16x2 I²C LCD, and audio output to both a built-in speaker and external headphones/speakers via a 3.5mm jack.<br><br>
 
-## About
+## About  :
 Inspired by a similar GreatScott project, this design focuses on simplicity, low cost, and prebuilt modules so it is easy to assemble and test on a breadboard.
 
 - **Key Features:** Manual frequency tuning, station presets, mute toggle, live frequency display on a 16x2 LCD, standalone speaker output, and a 3.5mm jack for earphones/external speakers.
@@ -18,7 +18,7 @@ The device is powered by an single 18650 Lithium-Ion battery, supported by a ded
 
 Now I started with building many circuits that I could find online with similar components but I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by GreatScott, my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project, but not super efficient.
 
-# Build Guide: 
+# Build Guide  : 
 To build the circuit just follow the given schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
 
 <p  align="center">
