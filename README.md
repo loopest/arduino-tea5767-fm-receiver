@@ -41,7 +41,6 @@ The power management system consists of three key components: a TP4056 charging 
 2. Select your **Board** and **Port**, then click **Upload**.
 
 ### Libraries Used
-- **`Wire.h`** — Built-in with Arduino IDE (no installation needed)
-- **`<LiquidCrystal_I2C.h>`** — Install via **Library Manager** (`Sketch` → `Include Library` → `Manage Libraries...`)
-- **`<TEA5767>`** — Download ZIP from `<https://github.com/mroger/TEA5767>` and install via `Sketch` → `Include Library` → `Add .ZIP Library...`
-
+- **`Wire.h`** — Built-in with Arduino IDE
+- **`<LiquidCrystal_I2C.h>`** — Install via **Library Manager**
+- **`<TEA5767>`** — Download ZIP from `<https://github.com/mroger/TEA5767>`
