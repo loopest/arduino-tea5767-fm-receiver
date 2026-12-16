@@ -28,7 +28,7 @@ The circuit is powered by a rechargeable 18650 lithium-ion battery, making the e
 
 The power management system consists of three key components: a TP4056 charging module that enables USB recharging of the battery, an MT3608 boost converter that efficiently converts the battery's 3.7V to a stable 5V for all components, and a master power switch that controls system operation (on/off).
   
-### ⚠️ Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
+#### ⚠️ Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
 
 # Bill Of Materials (BOM)  : 
 <p  align="center">
