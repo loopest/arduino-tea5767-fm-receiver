@@ -1,8 +1,8 @@
 # arduino-tea5767-fm-digital-receiver
 
-A compact, breadboard-friendly FM radio built around an **Arduino Nano** and a **TEA5767** FM receiver module covering **87.5–108 MHz**, powered by a rechargeable **18650 Li-ion** battery. It supports manual tuning, preset station selection, mute control, frequency readout on a **16x2 I²C LCD**, and audio output to both a built-in speaker and external headphones/speakers via a **3.5mm jack**.<br><br>
+A compact, breadboard-friendly FM radio built around an **Arduino Nano** and a TEA5767 FM receiver module covering 87.5–108 MHz, powered by a rechargeable 18650 Li-ion battery. It supports manual tuning, preset station selection, mute control, frequency readout on a 16x2 I²C LCD, and audio output to both a built-in speaker and external headphones/speakers via a 3.5mm jack.<br><br>
 
-## About & Design Notes
+## About
 Inspired by a similar GreatScott project, this design focuses on simplicity, low cost, and prebuilt modules so it is easy to assemble and test on a breadboard.
 
 - **Key Features:** Manual frequency tuning, station presets, mute toggle, live frequency display on a 16x2 LCD, standalone speaker output, and a 3.5mm jack for earphones/external speakers.
