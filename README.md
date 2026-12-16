@@ -39,7 +39,7 @@ The power management system consists of three key components: a TP4056 charging 
 
 ### Initial Steps
 1. Open [`Firmware/FMR.ino`](Firmware/FMR.ino) in Arduino IDE.
-2. Select your **Board** and **Port**, then click **Upload**.
+2. Select your **Board** and **Port**, then  **Upload**.
 
 ### Libraries Used
 - **`Wire.h`** — Built-in with Arduino IDE
