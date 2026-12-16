@@ -16,17 +16,21 @@ Now I started with building many circuits that I could find online with similar 
 
 Guide to Build: 
 To build the circuit just follow the schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
+<br>
 
 <p  align="center">
   <img src = "Hardware/Schematics/FMRC.png"  width="760"/>
 
+<br>
 This project implements an working FM radio with options for manual tuning, with preset station tuning of frequencies and also comes with an mute option for audio output. The respective frequency is displayed on the 16x2 LCD present in the circuit. The 16x2 LCD and the TEA5767 module use I²C Communication with Arduino Nano.
 For audio output, the TEA5767 offers an female jack connection where an external speaker or earphone can be connected. For betterment I decided to add an standlone speaker to the circuit, for this I have used an TRRS module which basically converts the aux connection between the TEA5767 (audio output) into pin connection which is then connected to an LM385 Amplifier Module for boosting the audio output because the TEA5767's line-level output is too weak to drive a speaker directly. The amplified output is then delivered to a standalone speaker.
 The circuit is powered by a rechargeable 18650 lithium-ion battery, making the entire system portable and sustainable.
+<br>
 
 <p  align="center">
   <img src = "Hardware/Schematics/BTFMRC.png" width="760" />
 
+  <br>
 The power management system consists of three key components: a TP4056 charging module that enables USB recharging of the battery, an MT3608 boost converter that efficiently converts the battery's 3.7V to a stable 5V for all components, and a master power switch that controls system operation (on/off).
   
 ⚠️ Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
