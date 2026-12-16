@@ -1,7 +1,7 @@
 # arduino-tea5767-fm-digital-receiver
 
 An low-cost digital FM radio using TEA5767 module and Arduino microcontroller.
-<br>
+<br><br>
 
 <p align="center">
   <img src="Images/FMfront.jpg" width="400" height="300"alt="Image 1"/>
@@ -9,28 +9,25 @@ An low-cost digital FM radio using TEA5767 module and Arduino microcontroller.
   <img src="Images/FMback.jpg" width="400" height="300" alt="Image 2"/>
 </p>
 
-<br>
+<br> <br>
 The device is powered by an single 18650 Lithium-Ion battery, supported by a dedicated charging circuit. The system successfully receives FM stations across the standard 87.5 - 108 MHz band and provides control options like manual frequency tuning, preset station selection and mute functionality. The circuit also includes a speaker connected to the board through an amplifier module, which is then linked to a TRRS module. The TRRS module is connected to the TEA5767 via an AUX connection. External speakers or headphones/earphones can also be connected to the TEA5767 module via 3.5mm jack.
 
 Now I started with building many circuits that I could find online with similar components but I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by GreatScott, my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project like this.
 
 Guide to Build: 
 To build the circuit just follow the schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
-<br>
 
 <p  align="center">
   <img src = "Hardware/Schematics/FMRC.png"  width="760"/>
 
-<br>
+
 This project implements an working FM radio with options for manual tuning, with preset station tuning of frequencies and also comes with an mute option for audio output. The respective frequency is displayed on the 16x2 LCD present in the circuit. The 16x2 LCD and the TEA5767 module use I²C Communication with Arduino Nano.
 For audio output, the TEA5767 offers an female jack connection where an external speaker or earphone can be connected. For betterment I decided to add an standlone speaker to the circuit, for this I have used an TRRS module which basically converts the aux connection between the TEA5767 (audio output) into pin connection which is then connected to an LM385 Amplifier Module for boosting the audio output because the TEA5767's line-level output is too weak to drive a speaker directly. The amplified output is then delivered to a standalone speaker.
 The circuit is powered by a rechargeable 18650 lithium-ion battery, making the entire system portable and sustainable.
-<br>
 
 <p  align="center">
   <img src = "Hardware/Schematics/BTFMRC.png" width="760" />
 
-  <br>
 The power management system consists of three key components: a TP4056 charging module that enables USB recharging of the battery, an MT3608 boost converter that efficiently converts the battery's 3.7V to a stable 5V for all components, and a master power switch that controls system operation (on/off).
   
 ⚠️ Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
