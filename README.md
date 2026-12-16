@@ -19,7 +19,7 @@ To build the circuit just follow the schematic circuit, for initial testing on b
   <img src = "Hardware/BOM/BOM.jpg" width="760"/>
 
 <p  align="center">
-  <img src = "Hardware/Schematics/FMRC.png"/>
+  <img src = "Hardware/Schematics/FMRC.png"  width="760"/>
 
 <p  align="center">
   <img src = "Hardware/Schematics/BTFMRC.png" width="760" />
