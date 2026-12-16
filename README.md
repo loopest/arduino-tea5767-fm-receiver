@@ -32,8 +32,8 @@ The power management system consists of three key components: a TP4056 charging 
 <p  align="center">
   <img src = "Hardware/BOM/BOM.jpg" width="760"/>
 
-- Editable spreadsheet: [`Hardware/BOM/BOM.xlsx`](hardware/bom.xlsx)
-- Printable copy: [`Hardware/BOM/BOM.pdf`](docs/bom.pdf)
+- Editable spreadsheet: [`Hardware/BOM/BOM.xlsx`](Hardware/BOM/BOM.xlsx)
+- Printable copy: [`Hardware/BOM/BOM.pdf`](Hardware/BOM/BOM.pdf)
 
 # Firmware :
 
