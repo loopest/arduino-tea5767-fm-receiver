@@ -9,7 +9,7 @@ The device is powered by an single 18650 Lithium-Ion battery, supported by a ded
   <img src="Images/FMback.jpg" width="400" height="300" alt="Image 2"/>
 </p>
 
-Now I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by [`https://www.instructables.com/Make-Your-Own-FM-Radio/`](GreatScottLab), my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project, but not super efficient.
+Now I find this circuit to be the most simple and cost effective design. It uses mostly modules which are prebuilt, so this circuit can be made on a breadboard too, and it shouldn't be that hard to work with. I got the initial idea after watching an similar project by [`GreatScottLab`](https://www.instructables.com/Make-Your-Own-FM-Radio/), my design specifically includes features like mute option, preset frequencies, and an much simpler design but still lacks on the option to control the volume of the audio. The power/battery circuit is good enough for an basic project, but not super efficient.
 
 # Build Guide  : 
 To build the circuit just follow the given schematic circuit, for initial testing on breadboard you can just connect the arduino to an host or an clean 5V supply for power should be enough.
