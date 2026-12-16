@@ -21,6 +21,9 @@ To build the circuit just follow the schematic circuit, for initial testing on b
 This project implements an working FM radio with options for manual tuning, with preset station tuning of frequencies and also comes with an mute option for audio output. The respective frequency is displayed on the 16x2 LCD present in the circuit. The 16x2 LCD and the TEA5767 module use I²C Communication with Arduino Nano.
 For audio output, the TEA5767 offers an female jack connection where an external speaker or earphone can be connected. For betterment I decided to add an standlone speaker to the circuit, for this I have used an TRRS module which basically converts the aux connection between the TEA5767 (audio output) into pin connection which is then connected to an LM385 Amplifier Module for boosting the audio output because the TEA5767's line-level output is too weak to drive a speaker directly. The amplified output is then delivered to a standalone speaker.
 The circuit is powered by a rechargeable 18650 lithium-ion battery, making the entire system portable and sustainable.
+<p align="center">
+  <img src="Hardware/Schematics/FMRC.png" width="45%" alt="Image 1" />
+  <img src="Hardware/Schematics/FMRC.png" width="45%" alt="Image 2" />
 
 <p  align="center">
   <img src = "Hardware/Schematics/BTFMRC.png" width="760" />
