@@ -37,9 +37,8 @@ The power management system consists of three key components: a TP4056 charging 
 # Firmware :
 
 ### Initial Steps
-1. Install **Arduino IDE** (v2.x recommended) and open `firmware/main.ino`.
-2. Connect your Arduino over USB and select your **Board** and **Port** from the top dropdown.
-3. Install the required libraries listed below, then click **Upload**.
+1. Open `Firmware/FMR.ino` in Arduino IDE.
+2. Select your **Board** and **Port**, then click **Upload**.
 
 ### Libraries Used
 - **`Wire.h`** — Built-in with Arduino IDE (no installation needed)
