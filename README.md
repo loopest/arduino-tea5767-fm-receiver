@@ -3,9 +3,9 @@
 An low-cost digital FM radio using TEA5767 module and Arduino microcontroller.
 
 <p align="center">
-  <img src="Images/FMfront.jpg" width="350" height="250"alt="Image 1"/>
+  <img src="Images/FMfront.jpg" width="400" height="300"alt="Image 1"/>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="Images/FMback.jpg" width="350" height="250" alt="Image 2"/>
+  <img src="Images/FMback.jpg" width="400" height="300" alt="Image 2"/>
 </p>
 
 The device is powered by an single 18650 Lithium-Ion battery, supported by a dedicated charging circuit. The system successfully receives FM stations across the standard 87.5 - 108 MHz band and provides control options like manual frequency tuning, preset station selection and mute functionality. The circuit also includes a speaker connected to the board through an amplifier module, which is then linked to a TRRS module. The TRRS module is connected to the TEA5767 via an AUX connection. External speakers or headphones/earphones can also be connected to the TEA5767 module via 3.5mm jack.
