@@ -2,7 +2,6 @@
 
 An low-cost digital FM radio using TEA5767 module and Arduino microcontroller.
 
-<br><br>
 <p align="center">
   <img src="Images/FMfront.jpg" width="400" height="300"alt="Image 1"/>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
