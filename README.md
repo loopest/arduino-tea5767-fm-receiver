@@ -30,9 +30,12 @@ The power management system consists of three key components: a TP4056 charging 
   
 ### ⚠️ Caution : Do not try to use the Radio while your charging the battery. This practice is not recommended for this circuit because the TP4056 lacks load-sharing (power-path) management, which creates safety risks and prevents the battery from charging properly.
 
-# BOM  : 
+# Bill Of Materials (BOM)  : 
 <p  align="center">
   <img src = "Hardware/BOM/BOM.jpg" width="760"/>
+
+- Editable spreadsheet: [`hardware/bom.xlsx`](hardware/bom.xlsx)
+- Printable copy: [`docs/bom.pdf`](docs/bom.pdf)
 
 # Firmware :
 
