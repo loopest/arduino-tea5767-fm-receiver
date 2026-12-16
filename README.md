@@ -38,11 +38,11 @@ The power management system consists of three key components: a TP4056 charging 
 
 # Firmware :
 
-### Initial Steps
+** Initial Steps **
 1. Open [`Firmware/FMR.ino`](Firmware/FMR.ino) in Arduino IDE.
 2. Select your **Board** and **Port**, then  **Upload**.
 
-### Libraries Used
+** Libraries Used **
 - **`Wire.h`** — Built-in with Arduino IDE
 - **`<LiquidCrystal_I2C.h>`** — Install via **Library Manager**
 - **`<TEA5767>`** — Download ZIP from [`<https://github.com/mroger/TEA5767>`](<https://github.com/mroger/TEA5767>)
