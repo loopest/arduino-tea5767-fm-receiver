@@ -1,8 +1,7 @@
 /*
  Digital FM Radio using TEA5767 & Arduino Nano
  @loopest - https://github.com/loopest/arduino-tea5767-fm-digital-receiver
-  License / Copyright:
-  Copyright (c) 2026 [loopest]. Licensed under the MIT License.
+ License : Copyright (c) 2026 [loopest]. Licensed under the MIT License.
 */
 
 //libraries
